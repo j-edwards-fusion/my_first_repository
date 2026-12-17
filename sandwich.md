@@ -3,6 +3,7 @@
 '''
 bread
 lettuce
+ham
 bread
 '''
 
